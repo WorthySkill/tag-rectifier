@@ -1,0 +1,11 @@
+{
+  "photos": 40,
+  "card_outline_found_pct": 97.5,
+  "mean_corner_error_px": 2.38,
+  "ocr_character_accuracy_pct": {
+    "raw photo": 31.1,
+    "rectified": 45.6,
+    "rectified + CLAHE": 45.7,
+    "rectified + relight + CLAHE": 96.9
+  }
+}
